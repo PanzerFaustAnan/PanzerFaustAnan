@@ -4,6 +4,13 @@ I'm a machine learning researcher from Dhaka, Bangladesh, working mainly on medi
 
 Right now, I'm working on deformable image registration and brain MRI segmentation (VoxelMorph, SynthSeg, FastSurfer) as a research assistant, and building small projects to learn the LLM and agent stack.
 
+### Tech stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,scikitlearn,opencv,fastapi,docker,githubactions,git,linux,bash,postgres,latex,nextjs,tailwind,vercel&perline=8" alt="Tech stack" />
+</p>
+
+Also: Hugging Face Transformers, LangGraph, Ultralytics YOLO, TensorRT/OpenVINO, FreeSurfer, SynthSeg, VoxelMorph, Streamlit
+
 ### Selected work
 - **[ppe-absence-detection](https://github.com/PanzerFaustAnan/ppe-absence-detection)**: Should a safety camera learn what a missing helmet looks like, or infer it? A controlled YOLO comparison with stress tests and deployment exports.
 - **[vision-works](https://github.com/PanzerFaustAnan/vision-works)**: Research notebooks on SynthSeg, FastSurfer and VLM-guided registration.

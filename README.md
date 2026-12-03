@@ -1,6 +1,6 @@
 ## Hi, I'm Anan
 
-I'm a machine learning researcher from Dhaka, Bangladesh, working mainly on medical image analysis and computer vision. I'm applying to PhD programs for Fall 2027.
+I'm a machine learning researcher from Dhaka, Bangladesh, working mainly on medical image analysis and computer vision.
 
 Right now, I'm working on deformable image registration and brain MRI segmentation (VoxelMorph, SynthSeg, FastSurfer) as a research assistant, and building small projects to learn the LLM and agent stack.
 
@@ -16,6 +16,7 @@ Also: Hugging Face Transformers, LangGraph, Ultralytics YOLO, TensorRT/OpenVINO,
 - **[vision-works](https://github.com/PanzerFaustAnan/vision-works)**: Research notebooks on SynthSeg, FastSurfer and VLM-guided registration.
 - **[quote-checker-langgraph](https://github.com/PanzerFaustAnan/quote-checker-langgraph)**: A LangGraph pipeline where the LLM only reads documents, and rules and people make the decisions.
 - **[diabetic-ckd-questionnaire-evaluation](https://github.com/PanzerFaustAnan/diabetic-ckd-questionnaire-evaluation)**: A fully reproducible clinical ML analysis built on my thesis dataset.
+- **[diabetic-ckd-risk-app](https://github.com/PanzerFaustAnan/diabetic-ckd-risk-app)**: A CKD risk explorer built end to end on the same data: FastAPI service, Docker, CI and a [live demo](https://diabetic-ckd-risk-app.onrender.com/).
 
 ### Publication
 - *A dataset of demographic and lifestyle risk factors for assessing chronic kidney disease development in diabetic patients*, Data in Brief (2026). [Dataset](https://doi.org/10.17632/hjkzgbxgv5.2)

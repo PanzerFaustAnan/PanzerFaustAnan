@@ -23,4 +23,4 @@ Also: Hugging Face Transformers, LangGraph, Ultralytics YOLO, TensorRT/OpenVINO,
 - *A dataset of demographic and lifestyle risk factors for assessing chronic kidney disease development in diabetic patients*, Data in Brief (2025). [Dataset](https://doi.org/10.17632/hjkzgbxgv5.2)
 
 ### Find me
-[Website](https://ahmed-anan-portfolio.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=2bMc0_kAAAAJ) · [ORCID](https://orcid.org/0009-0007-9319-1238) · [LinkedIn](https://www.linkedin.com/in/anan17)
+[Website](https://ahmed-anan-portfolio.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=2bMc0_kAAAAJ) · [ORCID](https://orcid.org/0009-0007-9319-1238) · [Kaggle](https://www.kaggle.com/ahmedanan17) · [LinkedIn](https://www.linkedin.com/in/anan17)

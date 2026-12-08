@@ -19,8 +19,8 @@ Also: Hugging Face Transformers, LangGraph, Ultralytics YOLO, TensorRT/OpenVINO,
 - **[diabetic-ckd-risk-app](https://github.com/PanzerFaustAnan/diabetic-ckd-risk-app)**: A CKD risk explorer built end to end on the same data: FastAPI service, Docker, CI and a [live demo](https://diabetic-ckd-risk-app.onrender.com/).
 
 ### Publications
-- *Classifying chronic kidney disease from non-invasive questionnaire features in adults with long-standing diabetes in Bangladesh: model development, internal validation and the limits of small-sample evidence*, medRxiv preprint (2026). [Paper](https://doi.org/10.64898/2026.11.19.26368470)
-- *A dataset of demographic and lifestyle risk factors for assessing chronic kidney disease development in diabetic patients*, Data in Brief (2026). [Dataset](https://doi.org/10.17632/hjkzgbxgv5.2)
+- *Classifying chronic kidney disease from non-invasive questionnaire features in adults with long-standing diabetes in Bangladesh: model development, internal validation and the limits of small-sample evidence*, medRxiv preprint (2026). [Paper](https://doi.org/10.64898/2026.11.19.26368470) · [Code](https://github.com/PanzerFaustAnan/diabetic-ckd-questionnaire-evaluation)
+- *A dataset of demographic and lifestyle risk factors for assessing chronic kidney disease development in diabetic patients*, Data in Brief (2025). [Dataset](https://doi.org/10.17632/hjkzgbxgv5.2)
 
 ### Find me
 [Website](https://ahmed-anan-portfolio.vercel.app) · [Google Scholar](https://scholar.google.com/citations?user=2bMc0_kAAAAJ) · [ORCID](https://orcid.org/0009-0007-9319-1238) · [LinkedIn](https://www.linkedin.com/in/anan17)
